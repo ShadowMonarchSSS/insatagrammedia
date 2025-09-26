@@ -1,0 +1,119 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Insatagram - demo</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- generated instagram-like logo + icons -->
+    <svg style="display:none;" aria-hidden="true">
+      <defs>
+        <linearGradient id="ig-grad" x1="0" x2="1">
+          <stop offset="0" stop-color="#feda75"/>
+          <stop offset="0.5" stop-color="#d62976"/>
+          <stop offset="1" stop-color="#962fbf"/>
+        </linearGradient>
+      </defs>
+
+      <symbol id="ig-logo" viewBox="0 0 100 100">
+        <rect x="5" y="5" width="90" height="90" rx="20" fill="url(#ig-grad)"/>
+        <circle cx="50" cy="50" r="22" fill="white" opacity="0.92"/>
+        <circle cx="72" cy="28" r="6" fill="white" opacity="0.92"/>
+        <circle cx="50" cy="50" r="12" fill="transparent" stroke="rgba(0,0,0,0.12)" stroke-width="2"/>
+      </symbol>
+
+      <symbol id="icon-heart" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 21s-7-4.9-9.2-8.1C-0.1 7.6 4 3 7.6 5.1 9.1 6 12 8.1 12 8.1s2.9-2.1 4.4-3C20 3 24.1 7.6 21.2 12.9 19 16.1 12 21 12 21z"/>
+      </symbol>
+
+      <symbol id="icon-comment" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M21 6h-18v11h4v4l5-4h9z"/>
+      </symbol>
+    </svg>
+</head>
+<body>
+    <div class="Layout">
+        <aside>
+            <div class="sidebar">
+                <!-- top logo -->
+                <div class="logo-row">
+                    <svg class="logo" width="36" height="36" aria-hidden="true"><use href="#ig-logo"></use></svg>
+                    <p class="brand">Insatagram</p>
+                </div>
+
+                <!-- navigation -->
+                <div class="side-item">
+                    <img width="22" src="https://uxwing.com/wp-content/themes/uxwing/download/web-app-development/home-page-white-icon.png" alt="">
+                    <p>Home</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://lh5.googleusercontent.com/proxy/akJxH7Vn4n98kHnQDTFmAQteVX1TV9DYhMnkzVVs_pjah0Wepu5fqJgOI6P02cHGvi1cb91YSWHhH1Inhl5zPyAYYTPJj4zammC4nKVjzMSnJB-IoVkSB2dSgDuYqdq_sqEo" alt="">
+                    <p>Search</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://img.icons8.com/ios11/512/FFFFFF/safari.png" alt="">
+                    <p>Interesting</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://img.icons8.com/ios7/512w/FFFFFF/instagram-reel.png" alt="">
+                    <p>Reels</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://flaticons.net/icon.php?slug_category=mobile-application&slug_icon=message" alt="">
+                    <p>Messages</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://uxwing.com/wp-content/themes/uxwing/download/relationship-love/white-heart-icon.png" alt="">
+                    <p>Notifications</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://uxwing.com/wp-content/themes/uxwing/download/user-interface/add-round-white-icon.png" alt="">
+                    <p>Add</p>
+                </div>
+                <div class="side-item">
+                    <img width="28" src="Default_pfp.svg.png" alt="">
+                    <p>Profile</p>
+                </div>
+                <div class="side-item">
+                    <img width="22" src="https://img.icons8.com/m_rounded/512/FFFFFF/settings.png" alt="">
+                    <p>Settings</p>
+                </div>
+            </div>
+        </aside>
+
+        <main>
+            <!-- gallery cards - overlay uses shared .img-overlay -->
+            <div class="image-card"><img src="gito.png" alt="gito"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="spider.png" alt="spider"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="gemini.png" alt="gemini"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="DISH.png" alt="dish"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="coding.png" alt="coding"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="shaurma.png" alt="shaurma"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="html.png" alt="html"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="PYTHON.png" alt="python"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="noticing.png" alt="noticing"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="setup.png" alt="setup"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="typing.png" alt="typing"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="SPAIDER.png" alt="spaider"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="BOOKWHY.png" alt="bookwhy"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="CAPTAIN.png" alt="captain"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+
+            <div class="image-card"><img src="dislike.png" alt="dislike"><div class="img-overlay"><div class="meta"><svg width="16" height="16"><use href="#icon-heart"></use></svg><span>1,234</span></div><div class="meta"><svg width="16" height="16"><use href="#icon-comment"></use></svg><span>56</span></div></div></div>
+        </main>
+    </div>
+</body>
+</html>
